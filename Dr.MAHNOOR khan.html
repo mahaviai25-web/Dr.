@@ -1,0 +1,2448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr Mahnoor - Pharmacy & Wellness</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+    /* ========== YAHAN CSS LAGANA ========== */
+    .floating-back-btn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: linear-gradient(135deg, #ff7a00, #ffb347);
+      color: #fff;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      text-decoration: none;
+      opacity: 0;
+      visibility: hidden;
+      transition: 0.3s;
+      z-index: 9999;
+      box-shadow: 0 8px 20px rgba(255, 122, 0, 0.4);
+      cursor: pointer;
+    }
+    .floating-back-btn.show { opacity: 1; visibility: visible; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: #fff; color: #222; }
+    img { max-width: 100%; display: block; }
+    .floating-back-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: linear-gradient(135deg, #ff7a00, #ffb347);
+  color: #fff;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  text-decoration: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s;
+  z-index: 999;
+  box-shadow: 0 8px 20px rgba(255, 122, 0, 0.4);
+}
+
+.floating-back-btn.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.floating-back-btn:hover {
+  transform: scale(1.1);
+}
+
+    /* ========== SECTION 1: DR MAHNOOR HERO ========== */
+    .hero-pharmacy {
+        background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), 
+                    url('https://images.unsplash.com/photo-1587854692152-cbe660dbde88?q=80&w=2070') no-repeat center/cover;
+        height: 100vh;
+        color: white;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+    }
+    .hero-content-pharmacy {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 0 20px;
+    }
+    .hero-content-pharmacy h1 {
+        font-size: 58px;
+        font-weight: 700;
+        line-height: 1.1;
+        margin-bottom: 15px;
+        letter-spacing: 1px;
+    }
+    .hero-content-pharmacy p {
+        font-size: 18px;
+        margin-bottom: 30px;
+        opacity: 0.9;
+        font-weight: 400;
+    }
+    .circle-badge {
+        position: absolute;
+        bottom: 60px;
+        left: 60px;
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: rotate 20s linear infinite;
+    }
+    .circle-badge span { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; }
+    .circle-badge::before { content: '✨'; font-size: 24px; position: absolute; }
+    @keyframes rotate { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+    /* ========== COMMON ========== */
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 70px; }
+    .logo { font-size: 26px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+    .logo span { color: #ff4d00; }
+    .nav-links { display: flex; gap: 30px; list-style: none; }
+    .nav-links a { text-decoration: none; color: white; font-size: 15px; font-weight: 500; }
+    .nav-right { display: flex; align-items: center; gap: 18px; font-size: 18px; }
+    .btn-outline { border: 1.5px solid white; padding: 9px 18px; border-radius: 6px; background: transparent; color: white; cursor: pointer; font-weight: 600; font-size: 14px; }
+    .btn-primary, .btn-orange { background: #ff7a00; border: none; padding: 14px 30px; border-radius: 7px; color: white; font-size: 15px; cursor: pointer; font-weight: 600; transition: 0.3s; }
+    .btn-primary:hover, .btn-orange:hover { background: #e56a00; }
+    .btn-outline-brown { border: 1.8px solid #c4a484; padding: 12px 32px; border-radius: 6px; background: transparent; color: #c4a484; font-size: 15px; font-weight: 600; cursor: pointer; margin-bottom: 60px; }
+
+.about-section {
+  padding: 80px 20px;
+  background: #fff7f0; /* Halka orange background */
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  max-width: 1100px;
+  margin: auto;
+  flex-wrap: wrap; /* Mobile pe neeche aa jaye */
+}
+
+.about-image img {
+  width: 380px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+.round-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.about-content h2 {
+  font-size: 38px;
+  color: #222;
+  margin-bottom: 10px;
+}
+.about-content h3 {
+  font-size: 18px;
+  color: #ff7a00; /* Orange color */
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+.about-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.btn-primary {
+  background: #ff7a00;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+.btn-primary:hover {
+  background: #e56e00;
+  transform: translateY(-2px);
+}
+
+/* Mobile Responsive */
+@media(max-width: 768px){
+  .about-container { 
+    flex-direction: column; 
+    text-align: center; 
+  }
+  .about-image img { 
+    width: 100%; 
+    height: 300px;
+  }
+}
+.team-section {
+  padding: 80px 20px;
+  background: #fff7f0; /* Halka orange background */
+  text-align: center;
+}
+
+.team-section h2 {
+  font-size: 38px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.team-section .subtitle {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 50px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.team-card {
+  background: #ffffff;
+  padding: 25px 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  border-bottom: 4px solid #ff7a00; /* Orange line neeche */
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+}
+
+.team-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%; /* Gol photo */
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #ff7a00;
+}
+
+.team-card h3 {
+  font-size: 20px;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.team-card p {
+  font-size: 14px;
+  color: #ff7a00; /* Orange text */
+  font-weight: 600;
+}
+
+
+    .services-section {
+  padding: 80px 20px;
+  background: #ffffff; /* White background */
+  text-align: center;
+}
+
+.services-section h2 {
+  font-size: 38px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.services-section .subtitle {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 50px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Auto adjust */
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.service-card {
+  background: #fff7f0; /* Halka orange */
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  border-top: 4px solid #f8f5f2; /* Orange line upar */
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(255,122,0,0.2);
+}
+
+.service-card .icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  font-size: 20px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+    /* ========== SECTION 2: DISCOVER PRODUCTS ========== */
+    .products-section { background: #fff; padding: 100px 20px; text-align: center; }
+    .products-section h2 { font-size: 42px; font-weight: 700; margin-bottom: 12px; }
+    .products-section p { font-size: 16px; color: #777; line-height: 1.7; margin-bottom: 30px; }
+    .products-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 25px; max-width: 1300px; margin: 0 auto; align-items: start; }
+    .product-card { border-radius: 12px; overflow: hidden; }
+    .product-card img { width: 100%; height: 430px; object-fit: cover; }
+    .product-card.center { transform: translateY(-40px); }
+
+    /* ========== SECTION 3: WHY CHOOSE US ========== */
+    .why-section { background: #fff7f0; padding: 100px 20px; text-align: center; }
+    .why-section h2 { font-size: 40px; font-weight: 700; margin-bottom: 15px; }
+    .why-section > p { font-size: 16px; color: #ff7a00; margin-bottom: 60px; }
+    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; max-width: 1200px; margin: 0 auto; }
+    .why-card { background:  #fff7f0; padding: 40px 30px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); }
+    .why-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 12px; }
+    .why-card p { font-size: 15px; color:#777; line-height: 1.6; }
+
+/* ========== LOCATION SECTION ========== */
+.location-section {
+  padding: 100px 20px;
+  background: #fff;
+}
+
+.location-section h2 {
+  font-size: 42px;
+  color: #1a1a1a;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.location-section .subtitle {
+  font-size: 17px;
+  color: #666;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.location-wrapper {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: center;
+}
+
+.map-box {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+  border: 3px solid #ff7a00;
+}
+
+.location-info {
+  background: linear-gradient(135deg, #ff7a00 0%, #ff9a3d 100%);
+  padding: 50px 40px;
+  border-radius: 20px;
+  color: #fff;
+}
+
+.location-info h3 {
+  font-size: 26px;
+  margin-bottom: 25px;
+}
+
+.location-info p {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.whatsapp-btn {
+  display: inline-block;
+  background: #25D366;
+  color: #fff;
+  padding: 15px 30px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.05);
+}
+
+@media(max-width: 900px) {
+  .location-wrapper { grid-template-columns: 1fr; }
+}
+    
+    /* ========== SECTION 4: SUPPLEMENTS ========== */
+    .supplements-section { padding: 100px 70px; display: flex; align-items: center; gap: 60px; max-width: 1300px; margin: 0 auto; }
+    .supplements-text { flex: 1; }
+    .supplements-text h2 { font-size: 42px; font-weight: 700; margin-bottom: 20px; }
+    .supplements-text p { font-size: 16px; color: #777; line-height: 1.8; margin-bottom: 30px; }
+    .supplements-img { flex: 1; }
+    .supplements-img img { width: 100%; height: 480px; object-fit: cover; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+    /* ========== REVIEWS SECTION ========== */
+/* ========== REVIEWS SECTION ========== */
+.reviews-section {
+  padding: 80px 20px;
+  background: #fff7f0; /* Why Choose wala background */
+  text-align: center;
+}
+
+.reviews-section .container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.reviews-section h2 {
+  font-size: 38px;
+  color: #222;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.reviews-section .subtitle {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 50px;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.review-card {
+  background: #ffffff;
+  padding: 35px 30px;
+  border-radius: 15px;
+  text-align: left;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+  border-top: 4px solid #ff7a00; /* Orange top border */
+  transition: all 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(255,122,0,0.15);
+}
+
+.review-card .stars {
+  color: #ff7a00;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.review-card .review-text {
+  font-size: 15px;
+  color: #444;
+  font-style: italic;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.review-user {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.review-user img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ff7a00;
+}
+
+.review-user h4 {
+  margin: 0;
+  color: #222;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.review-user span {
+  color: #ff7a00;
+  font-size: 13px;
+  font-weight: 500;
+}
+/* ========== SPECIAL OFFER SECTION ========== */
+.offer-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #ff7a00 0%, #ffaa00 100%); /* Orange gradient */
+  color: #fff;
+}
+
+.offer-section .container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.offer-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background: rgba(255,255,255,0.1);
+  padding: 50px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.offer-content {
+  flex: 1;
+}
+
+.offer-tag {
+  background: #fff;
+  color: #ff7a00;
+  display: inline-block;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.offer-content h2 {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.offer-text {
+  font-size: 16px;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+.offer-btn {
+  background: #fff;
+  color: #ff7a00;
+  padding: 14px 35px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.offer-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.countdown {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.countdown div {
+  text-align: center;
+  background: rgba(255,255,255,0.2);
+  padding: 12px;
+  border-radius: 10px;
+  min-width: 70px;
+}
+
+.countdown span {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.countdown p {
+  font-size: 12px;
+  margin: 0;
+}
+
+.offer-image img {
+  max-width: 400px;
+  border-radius: 15px;
+}
+
+@media(max-width: 900px) {
+  .offer-box { flex-direction: column; text-align: center; }
+  .offer-image img { max-width: 100%; }
+}
+
+/* ========== FAQ SECTION ========== */
+.faq-section {
+  padding: 80px 20px;
+  background: #fff7f0; /* White background */
+  text-align: center;
+}
+
+.faq-section .container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.faq-section h2 {
+  font-size: 38px;
+  color: #222;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.faq-section .subtitle {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 50px;
+}
+
+.faq-wrapper {
+  text-align: left;
+}
+
+.faq-item {
+  background: #f8f9fa;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.faq-item:hover {
+  border-color: #ff7a00;
+}
+
+.faq-question {
+  width: 100%;
+  background: darkcyan;
+  border: none;
+  padding: 20px 25px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #222;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-question span {
+  font-size: 24px;
+  color: #ff7a00;
+  transition: 0.3s;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.faq-answer p {
+  padding: 0 25px 20px 25px;
+  font-size: 15px;
+  color: #555;
+  line-height: 1.7;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 200px; /* Jitna content ho */
+}
+
+.faq-item.active .faq-question span {
+  transform: rotate(45deg);
+}
+/* ========== BEFORE AFTER SECTION ========== */
+.results-section {
+  padding: 80px 20px;
+  background:lightblue;
+  text-align: center;
+}
+
+.results-section h2 {
+  font-size: 38px;
+  color: #222;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.results-section .subtitle {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 50px;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.result-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.result-card:hover {
+  transform: translateY(-8px);
+}
+
+.result-images {
+  display: flex;
+}
+
+.img-box {
+  position: relative;
+  width: 50%;
+}
+
+.img-box img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.img-box span {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: #ff7a00;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.result-info {
+  padding: 25px;
+  text-align: left;
+}
+
+.result-info h4 {
+  color: #222;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.result-info p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.result-info .name {
+  color: #ff7a00;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+    /* ========== SECTION 5: CATEGORIES GRID ========== */
+    .categories-grid-section { padding: 60px 70px 100px; max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+    .category-card { display: flex; align-items: center; background: #f8f8f8; border-radius: 12px; overflow: hidden; }
+    .category-card-text { flex: 1; padding: 50px 40px; }
+    .category-card-text h3 { font-size: 32px; font-weight: 700; margin-bottom: 20px; line-height: 1.2; }
+    .category-card-img { flex: 1; height: 320px; }
+    .category-card-img img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* ========== SECTION 6: LATEST PRODUCTS ========== */
+    .latest-products { background: #0a3d2e; padding: 80px 70px; color: white; }
+    .latest-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 50px; max-width: 1300px; margin: 0 auto 50px; }
+    .latest-header h2 { font-size: 38px; font-weight: 700; }
+    .latest-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; max-width: 1300px; margin: 0 auto; }
+    .latest-product-img { background: white; border-radius: 8px; overflow: hidden; margin-bottom: 18px; }
+    .latest-product-img img { width: 100%; height: 320px; object-fit: cover; }
+    .product-name { font-size: 17px; font-weight: 600; color: white; margin-bottom: 8px; }
+    .product-price { font-size: 15px; color: #ddd; margin-bottom: 12px; }
+    .add-to-cart { color: #ff7a00; font-size: 14px; font-weight: 600; text-decoration: none; }
+
+    /* ========== CUTE FREEBIE CORNER SECTION ========== */
+.freebie-section {
+  padding: 100px 20px;
+  background: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Floating cute shapes */
+.freebie-section::before {
+  content: '✨';
+  position: absolute;
+  top: 8%;
+  left: 8%;
+  font-size: 35px;
+  opacity: 0.15;
+  animation: float 4s ease-in-out infinite;
+}
+.freebie-section::after {
+  content: '💊';
+  position: absolute;
+  bottom: 8%;
+  right: 8%;
+  font-size: 40px;
+  opacity: 0.15;
+  animation: float 5s ease-in-out infinite reverse;
+}
+
+.freebie-header {
+  text-align: center;
+  margin-bottom: 60px;
+  position: relative;
+  z-index: 2;
+}
+
+.freebie-header .cute-badge {
+  background: linear-gradient(135deg, #ff7a00, #ffb347);
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.freebie-header h2 {
+  font-size: 40px;
+  color: #1a1a1a;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.freebie-header p {
+  font-size: 17px;
+  color: #777;
+}
+
+.freebie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+
+.freebie-card {
+  background: linear-gradient(135deg, #fff5eb 0%, #ffeef0 100%);
+  padding: 45px 35px;
+  border-radius: 25px;
+  text-align: center;
+  border: 2px dashed #ffb347;
+  transition: 0.4s;
+  position: relative;
+}
+
+.freebie-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 50px rgba(255, 182, 193, 0.3);
+  border-style: solid;
+  border-color: #ff7a00;
+}
+
+.freebie-icon {
+  font-size: 60px;
+  margin-bottom: 20px;
+  animation: bounce 2s infinite;
+}
+
+.freebie-card h3 {
+  font-size: 24px;
+  color: #ff7a00;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.freebie-card p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 25px;
+  min-height: 50px;
+}
+
+.download-btn {
+  display: inline-block;
+  background: #fff;
+  color: #ff7a00;
+  padding: 14px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  border: 2px solid #ff7a00;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background: linear-gradient(135deg, #ff7a00, #ffb347);
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 122, 0, 0.3);
+}
+
+@keyframes float {
+ 0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(10deg); }
+}
+
+@media(max-width: 768px) {
+  .freebie-header h2 { font-size: 32px; }
+}
+    /* ========== CUTE HEALTH TIPS SECTION ========== */
+.tips-section {
+  padding: 100px 20px;
+  background: #fff;
+  position: relative;
+}
+
+.tips-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.cute-badge {
+  background: linear-gradient(135deg, #ff7a00, #ffb347);
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.tips-header h2 {
+  font-size: 40px;
+  color: #1a1a1a;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.tips-header p {
+  font-size: 17px;
+  color: #777;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.tip-card {
+  padding: 35px 30px;
+  border-radius: 25px;
+  text-align: center;
+  transition: 0.4s;
+  border: 2px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.tip-card:hover {
+  transform: translateY(-8px) rotate(-1deg);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* Cute Pastel Backgrounds */
+.tip-card.pink { background: #ffeef0; }
+.tip-card.peach { background: #fff5eb; }
+.tip-card.lavender { background: #f3e8ff; }
+.tip-card.mint { background: #e8fff5; }
+.tip-card.yellow { background: #fffde8; }
+.tip-card.blue { background: #e8f4ff; }
+
+.tip-emoji {
+  font-size: 50px;
+  margin-bottom: 20px;
+  animation: wiggle 2s ease-in-out infinite;
+}
+
+.tip-card h3 {
+  font-size: 22px;
+  color: #333;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.tip-card p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.7;
+}
+
+@keyframes wiggle {
+ 0%, 100% { transform: rotate(0deg); }
+ 25% { transform: rotate(-5deg); }
+  75% { transform: rotate(5deg); }
+}
+
+@media(max-width: 768px) {
+  .tips-header h2 { font-size: 32px; }
+}
+
+    /* ========== SECTION 7: OUR ADVANTAGES ========== */
+    .advantages-section { background: #fff7f0; padding: 100px 70px; text-align: center;font-size: 14px; color: #555; }
+    .advantages-section h2 { font-size: 38px; font-weight: 700; margin-bottom: 15px; }
+    .advantages-section > p { font-size: 16px; color: #777; line-height: 1.7; max-width: 800px; margin: 0 auto 60px; }
+    .advantages-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; max-width: 1200px; margin: 0 auto; }
+    .advantage-card { background:lightpink; padding: 35px 30px; border-radius: 8px; text-align: left; transition: 0.3s; }
+    .advantage-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.08); }
+    .advantage-card h3 { font-size: 18px; font-weight: 600; color: black; margin-bottom: 12px; }
+    .advantage-card p { font-size: 14px; color: #777; line-height: 1.6; }
+
+    /* ========== CUTE COMMUNITY BANNER SECTION ========== */
+.community-section {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #ff7a00 0%, #ffb347 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Cute floating hearts */
+.community-section::before {
+  content: '💕';
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  font-size: 40px;
+  opacity: 0.2;
+  animation: float 4s ease-in-out infinite;
+}
+.community-section::after {
+  content: '🌸';
+  position: absolute;
+  bottom: 10%;
+  right: 5%;
+  font-size: 50px;
+  opacity: 0.2;
+  animation: float 5s ease-in-out infinite reverse;
+}
+
+.community-wrapper {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 50px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.cute-icons {
+  font-size: 35px;
+  margin-bottom: 20px;
+  animation: bounce 2s infinite;
+}
+
+.community-text h2 {
+  font-size: 42px;
+  color: #fff;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.community-text p {
+  font-size: 18px;
+  color: #fff;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  opacity: 0.95;
+}
+
+/* Community Stats */
+.community-stats {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 35px;
+}
+
+.community-stats div {
+  text-align: center;
+}
+
+.community-stats h4 {
+  font-size: 32px;
+  color: #fff;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.community-stats span {
+  font-size: 14px;
+  color: #fff;
+  opacity: 0.9;
+  font-weight: 600;
+}
+
+.join-btn {
+  display: inline-block;
+  background: #fff;
+  color: #ff7a00;
+  padding: 18px 40px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 700;
+  transition: 0.3s;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.join-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+.community-image img {
+  width: 100%;
+  border-radius: 25px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+  border: 5px solid #fff;
+}
+
+@keyframes bounce {
+ 0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@media(max-width: 900px) {
+  .community-wrapper { grid-template-columns: 1fr; text-align: center; }
+  .community-stats { justify-content: center; }
+  .community-text h2 { font-size: 32px; }
+}
+    /* ========== CONTACT SECTION - BRANDED PREMIUM ========== */
+.contact-section {
+  padding: 100px 20px;
+  background: #ffffff;
+  position: relative;
+}
+
+/* Top & Bottom Brand Border */
+.contact-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, #ff7a00, #ffb347);
+}
+.contact-section::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, #ffb347, #ff7a00);
+}
+
+.contact-section .container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.contact-section h2 {
+  font-size: 44px;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: -1px;
+}
+
+.contact-section .subtitle {
+  font-size: 17px;
+  color: #666;
+  margin-bottom: 70px;
+  text-align: center;
+}
+
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  max-width: 1150px;
+  margin: auto;
+}
+
+/* LEFT CARD - Orange Brand */
+.contact-info {
+  background: linear-gradient(135deg, #ff7a00 0%, #ff9a3d 100%);
+  padding: 50px 40px;
+  border-radius: 24px;
+  color: #fff;
+  box-shadow: 0 20px 50px rgba(255, 122, 0, 0.25);
+}
+
+.contact-info h3 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.contact-info p {
+  margin-bottom: 20px;
+  font-size: 15px;
+  display: flex;
+  gap: 12px;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+.contact-info strong {
+  color: #fff;
+  font-weight: 700;
+  min-width: 80px;
+}
+
+.socials {
+  margin-top: 35px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.socials a {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid rgba(255,255,255,0.3);
+  transition: 0.3s;
+}
+.socials a:hover {
+  background: #fff;
+  color: #ff7a00;
+  transform: translateY(-2px);
+}
+
+/* RIGHT CARD - Clean Form */
+.contact-form {
+  background: #fff;
+  padding: 50px 45px;
+  border-radius: 24px;
+  border: 1px solid #f0f0f0;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+}
+
+.contact-form input, 
+.contact-form select, 
+.contact-form textarea {
+  width: 100%;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  border: 1.5px solid #e8e8e8;
+  border-radius: 12px;
+  font-size: 15px;
+  background: #fafafa;
+  transition: 0.3s;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.contact-form input:focus, 
+.contact-form select:focus, 
+.contact-form textarea:focus {
+  border-color: #ff7a00;
+  background: #fff;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(255, 122, 0, 0.08);
+}
+
+.contact-form button {
+  width: 100%;
+  background: linear-gradient(135deg, #ff7a00 0%, #ff9a3d 100%);
+  color: #fff;
+  border: none;
+  padding: 18px;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+  letter-spacing: 0.5px;
+  box-shadow: 0 8px 25px rgba(255, 122, 0, 0.3);
+}
+
+.contact-form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(255, 122, 0, 0.4);
+}
+
+/* Mobile Responsive */
+@media(max-width: 900px) {
+  .contact-wrapper { grid-template-columns: 1fr; }
+  .contact-info, .contact-form { padding: 35px 25px; }
+  .contact-section h2 { font-size: 34px; }
+}
+/* ========== DOCTOR'S MESSAGE SECTION ========== */
+.doctor-message-section {
+  padding: 120px 20px;
+  background: #fafafa;
+}
+
+.doctor-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: center;
+}
+
+/* Left Side - Image */
+.doctor-media {
+  position: relative;
+}
+
+.doctor-media img {
+  width: 100%;
+  border-radius: 25px;
+  box-shadow: 0 25px 60px rgba(255, 122, 0, 0.2);
+  border: 5px solid #fff;
+}
+
+.play-btn {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #ff7a00, #ffb347);
+  color: #fff;
+  padding: 15px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+  box-shadow: 0 10px 30px rgba(255, 122, 0, 0.4);
+  transition: 0.3s;
+}
+
+.play-btn:hover {
+  transform: translateX(-50%) scale(1.05);
+}
+
+/* Right Side - Text */
+.doctor-text .tag {
+  background: #ff7a00;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.doctor-text h2 {
+  font-size: 40px;
+  color: #1a1a1a;
+  margin: 20px 0 8px;
+  font-weight: 800;
+}
+
+.doctor-text .intro {
+  color: #ff7a00;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.doctor-text p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.signature {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 30px 0;
+  padding-top: 20px;
+  border-top: 2px solid #eee;
+}
+
+.signature img {
+  height: 50px;
+}
+
+.signature p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.book-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #ff7a00, #ff9a3d);
+  color: #fff;
+  padding: 18px 40px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 700;
+  transition: 0.3s;
+  box-shadow: 0 8px 25px rgba(255, 122, 0, 0.3);
+}
+
+.book-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(255, 122, 0, 0.4);
+}
+
+@media(max-width: 900px) {
+  .doctor-wrapper { grid-template-columns: 1fr; }
+  .doctor-text h2 { font-size: 32px; }
+}
+/* ========== CUTE NEWSLETTER SECTION ========== */
+.newsletter-section {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #fff5f7 0%, #ffeef0 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Cute floating dots background */
+.newsletter-section::before {
+  content: '✨';
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  font-size: 40px;
+  opacity: 0.2;
+  animation: float 4s ease-in-out infinite;
+}
+.newsletter-section::after {
+  content: '🌸';
+  position: absolute;
+  bottom: 10%;
+  right: 5%;
+  font-size: 50px;
+  opacity: 0.2;
+  animation: float 5s ease-in-out infinite;
+}
+
+.newsletter-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 50px;
+  max-width: 1000px;
+  margin: auto;
+  background: #fff;
+  padding: 60px;
+  border-radius: 30px;
+  box-shadow: 0 20px 60px rgba(255, 182, 193, 0.3);
+  border: 2px dashed #ffb347;
+  position: relative;
+  z-index: 2;
+}
+
+.newsletter-image img {
+  width: 100%;
+  border-radius: 20px;
+  animation: wiggle 3s ease-in-out infinite;
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-2deg); }
+ 50% { transform: rotate(2deg); }
+}
+
+.cute-icons {
+  font-size: 30px;
+  margin-bottom: 15px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+ 0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.newsletter-content h2 {
+  font-size: 36px;
+  color: #ff7a00;
+  font-weight: 800;
+  margin-bottom: 15px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.newsletter-content p {
+  font-size: 17px;
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 16px 20px;
+  border: 2px solid #ffeef0;
+  border-radius: 15px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.newsletter-form input:focus {
+  border-color: #ff7a00;
+  box-shadow: 0 0 0 3px rgba(255, 122, 0, 0.1);
+}
+
+.newsletter-form button {
+  background: linear-gradient(135deg, #ff7a00, #ffb347);
+  color: #fff;
+  border: none;
+  padding: 16px 30px;
+  border-radius: 15px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.newsletter-form button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 122, 0, 0.3);
+}
+
+.small-note {
+  font-size: 13px;
+  color: #999;
+  margin: 0;
+}
+
+@media(max-width: 900px) {
+  .newsletter-wrapper { grid-template-columns: 1fr; padding: 40px 30px; }
+  .newsletter-form { flex-direction: column; }
+}
+
+    /* ========== SECTION 8: FOOTER ========== */
+    .footer { background: #0a2a1f; color: white; padding: 80px 70px 30px; }
+    .footer-top { display: grid; grid-template-columns: 2fr 1.5fr 1fr 1fr 1fr; gap: 50px; max-width: 1400px; margin: 0 auto 50px; padding-bottom: 50px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .footer-col-1 p { color: #aaa; font-size: 15px; line-height: 1.6; }
+    .footer-contact { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 20px; color: #ddd; font-size: 15px; }
+    .footer-col h4 { font-size: 18px; font-weight: 600; margin-bottom: 20px; }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 12px; }
+    .footer-col ul li a { color: #aaa; text-decoration: none; font-size: 15px; }
+    .footer-col ul li a:hover { color: #ff7a00; }
+    .footer-bottom { display: flex; justify-content: space-between; align-items: center; max-width: 1400px; margin: 0 auto; font-size: 14px; color: #aaa; }
+
+    /* Mobile */
+    @media (max-width: 992px) {
+        nav { padding: 20px 25px; }
+        .nav-links { display: none; }
+        .hero-content-pharmacy h1 { font-size: 38px; }
+        .products-grid, .why-grid, .advantages-grid { grid-template-columns: 1fr; }
+        .product-card.center { transform: translateY(0); }
+        .supplements-section, .categories-grid-section { flex-direction: column; grid-template-columns: 1fr; padding: 60px 25px; }
+        .latest-grid { grid-template-columns: repeat(2, 1fr); }
+        .footer-top { grid-template-columns: 1fr 1fr; padding: 0 25px 50px; }
+        .footer-bottom { flex-direction: column; gap: 15px; padding: 0 25px; }
+    }
+    @media (max-width: 600px) {
+        .latest-grid { grid-template-columns: 1fr; }
+        .footer-top { grid-template-columns: 1fr; }
+    }
+</style>
+</head>
+<body>
+
+<!-- ========== SECTION 1: DR MAHNOOR HERO ========== -->
+<section id="home" class="hero-pharmacy">
+    <nav>
+        <div class="logo"><span>❤️</span> Hearty</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#Our team">Our team</a></li>
+            <li><a href="#services">Services</a></li><li><a href="#shop">Shop</a></li><li><a href="offers">Offers</a></li><a href="#contact">Contact</a></li><a href="#" id="backToTop" class="floating-back-btn">⬆</a>
+             <a href="#" id="backToTop" class="floating-back-btn">⬆</a>
+        </ul>
+        <div class="nav-right"><a href="#contact" class="btn-outline">Book Now</a></div>
+    </nav>
+    <div id="About" class="hero-content-pharmacy">
+        <h1>HELLO, I M<br>DR MAHNOOR</h1>
+        <p>Pharmacist & Health Wellness Expert</p>
+        <a href="#contact" class="btn-orange">Consult Now</a>
+    </div>
+    <div class="circle-badge"><span>REACH OUT AND SAY HI • PRIORITY TO YOUR HEALTH</span></div>
+</section>
+<!-- ========== ABOUT US SECTION ========== -->
+<section id="about" class="about-section">
+  <div class="about-container">
+    
+    <div class="about-image">
+      <img src="me.jpg" alt="Dr Mahnoor" class="round-img">
+    </div>
+
+    <div class="about-content">
+      <h2>About Dr. Mahnoor</h2>
+      <h3>Pharmacist & Health Wellness Expert</h3>
+      <p>
+        Hello! I'm Dr. Mahnoor. With over 8 years of experience in pharmacy and holistic wellness, 
+        my mission is to combine the power of science and nature to help you achieve your healthiest life.
+      </p>
+      <p>
+        Every product on Hearty is carefully formulated, tested, and made with 100% natural ingredients. 
+        Because your health deserves the best.
+      </p>
+      <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView()">
+        Book Consultation
+      </button>
+    </div>
+
+  </div>
+<!-- ========== TEAM SECTION ========== -->
+<section id="Our team" class="team-section">
+  <div class="container">
+    <h2>Meet Our Team</h2>
+    <p class="subtitle">Experts dedicated to your health and wellness</p>
+    
+    <div class="team-grid">
+      
+      <div class="team-card">
+        <img src="me.jpg" alt="Dr Mahnoor">
+        <h3>Dr. Mahnoor</h3>
+        <p>Founder & Lead Consultant</p>
+      </div>
+
+      <div class="team-card">
+        <img src="pic1.jpg" alt="Nutritionist">
+        <h3>Ayesha Khan</h3>
+        <p>Certified Nutritionist</p>
+      </div>
+
+      <div class="team-card">
+        <img src="pic3.jpg" alt="Skincare Expert">
+        <h3>Sana Ahmed</h3>
+        <p>Skincare Specialist</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ========== TEAM KHATAM ========== -->
+
+
+</section>
+<!-- ========== SERVICES SECTION ========== -->
+<section id="services" class="services-section">
+  <div class="container">
+    <h2>Our Services</h2>
+    <p class="subtitle">Personalized care for your health and wellness journey</p>
+    
+    <div class="services-grid">
+      
+      <div class="service-card">
+        <div class="icon">🩺</div>
+        <h3>1-on-1 Consultation</h3>
+        <p>Personal health consultation with Dr. Mahnoor. Get expert advice tailored to your body and lifestyle.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">💊</div>
+        <h3>Custom Supplement Plans</h3>
+        <p>Get a personalized supplement plan based on your health goals. Hair, skin, immunity & more.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">🌿</div>
+        <h3>Natural Skincare Solutions</h3>
+        <p>Natural and science-backed skincare products for glowing, healthy skin. Made with pure ingredients.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">📦</div>
+        <h3>Wellness Product Delivery</h3>
+        <p>Doorstep delivery of all Hearty wellness products across Pakistan. Fast & secure shipping.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ========== SECTION 2: DISCOVER PRODUCTS ========== -->
+<section id="shop" class="products-section">
+    <h2>Discover Our Products</h2>
+    <p>We put intention into every product we make<br>with the balance of science and nature</p>
+    <button class="btn-outline-brown">Try out now</button>
+    <div class="products-grid">
+        <div class="product-card"><img src="TABS.jpg" alt="Vitamins"></div>
+        <div class="product-card center"><img src="HAIR OIL.jpg" alt="BLACK HAIR OIL"></div>
+        <div class="product-card"><img src="WHITENING CAPSULE.jpg" alt="SKIN WHITE"></div>
+        
+    </div>
+
+</section>
+
+<!-- ========== SECTION 3: WHY CHOOSE US ========== -->
+<section class="why-section">
+    <h2>Why Choose Hearty</h2>
+    <p>We are committed to your health and wellness journey</p>
+    <div class="why-grid">
+        <div class="why-card"><h3>100% Natural</h3><p>All our products are made from pure natural ingredients with no harmful chemicals.</p></div>
+        <div class="why-card"><h3>Science Backed</h3><p>Every formula is developed by experts and tested for maximum effectiveness.</p></div>
+        <div class="why-card"><h3>Trusted by Thousands</h3><p>Join over 50,000 happy customers who trust Hearty for their wellness needs.</p></div>
+    </div>
+</section>
+<!-- ========== LOCATION SECTION ========== -->
+<section id="location" class="location-section">
+  <div class="container">
+    <h2>Visit Our Clinic</h2>
+    <p class="subtitle">Come meet us for a personalized consultation</p>
+
+    <div class="location-wrapper">
+      <div class="map-box">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3308.123!2d71.5249!3d34.0151!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzTCsDAwJzU0LjQiTiA3McKwMzEnMjkuNiJF!5e0!3m2!1sen!2s!4v1234567890"
+          width="100%" 
+          height="400" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+      <div class="location-info">
+        <h3>Hearty Health Clinic</h3>
+        <p><strong>Address:</strong> Hayatabad Medical Complex, Phase 4, Peshawar, KPK</p>
+        <p><strong>Phone:</strong> +92 300 1234567</p>
+        <p><strong>Email:</strong> info@hearty.com</p>
+        <a href="https://wa.me/923001234567" class="whatsapp-btn">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ========== LOCATION END ========== -->
+
+<!-- ========== SECTION 4: SUPPLEMENTS ========== -->
+ 
+<section class="supplements-section">
+    <div class="supplements-text">
+        <a href="#shop"><h2>Supplements</h2></a>
+        <p>We use our knowledge and expertise to help you live your best life. This means creating natural health & wellness products that help people make their life better</p>
+        <button class="btn-orange">Explore Category</button>
+    </div>
+    <div class="supplements-img">
+        <img src="SUPLEMENTS.jpg" alt="Turmeric and Ginger Supplement">
+    </div>
+</section>
+ 
+<!-- ========== REVIEWS SECTION ========== -->
+<section id="reviews" class="reviews-section">
+  <div class="container">
+    
+    <h2>What Our Customers Say</h2>
+    <p class="subtitle">50,000+ happy customers trust Hearty</p>
+
+    <div class="reviews-grid">
+      
+      <!-- Review Card 1 -->
+      <div class="review-card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="review-text">
+          "Vitamin C ne meri immunity bohot strong kar di. 2 mahine se use kar rahi hun, ab sardi zukam nahi hota. Delivery bhi 2 din me aa gayi."
+        </p>
+        <div class="review-user">
+          <img src="pici.jpg" alt="Fatima">
+          <div>
+            <h4>Fatima A.</h4>
+            <span>Verified Buyer</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review Card 2 -->
+      <div class="review-card">
+        <div class="stars">⭐</div>
+        <p class="review-text">
+          "Collagen powder se meri skin 3 weeks me hi glow karne lag gayi. Products 100% original hain aur price bhi reasonable hai. Highly recommended!"
+        </p>
+        <div class="review-user">
+          <img src="pici2.jpg" alt="Ayesha">
+          <div>
+            <h4>Ayesha K.</h4>
+            <span>Verified Buyer</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review Card 3 -->
+      <div class="review-card">
+        <div class="stars">⭐</div>
+        <p class="review-text">
+          "Dr. Mahnoor ki guidance se weight loss journey bohot easy ho gayi. Supplements aur diet plan dono top notch. Thank you Hearty Team!"
+        </p>
+        <div class="review-user">
+          <img src="pici3.jpg" alt="Sara">
+          <div>
+            <h4>Sara M.</h4>
+            <span>Verified Buyer</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ========== REVIEWS KHATAM ========== -->
+<!-- ========== REVIEWS KHATAM ========== -->
+<!-- ========== SPECIAL OFFER SECTION ========== -->
+<section id="offers" class="offer-section">
+  <div class="container">
+    
+    <div class="offer-box">
+      <div class="offer-content">
+        <p class="offer-tag">LIMITED TIME ONLY</p>
+        <h2>Get 25% OFF <br>On Your First Order</h2>
+        <p class="offer-text">Ab sehatmand zindagi shuru karein Hearty ke saath. 5000+ se upar ke order par Free Delivery bhi!</p>
+        
+        <a href="#supplements-list" class="offer-btn">Shop Now</a>
+        
+        <div class="countdown">
+          <div><span id="days">02</span><p>Days</p></div>
+          <div><span id="hours">12</span><p>Hours</p></div>
+          <div><span id="mins">45</span><p>Minutes</p></div>
+          <div><span id="secs">30</span><p>Seconds</p></div>
+        </div>
+      </div>
+
+      <div class="offer-image">
+        <img src="HAIR OIL.jpg" alt="Special Offer">
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ========== OFFER KHATAM ========== -->
+
+
+
+<!-- ========== FAQ SECTION ========== -->
+<section id="faq" class="faq-section">
+  <div class="container">
+    
+    <h2>Frequently Asked Questions</h2>
+    <p class="subtitle">Aapke sawal, hamare jawab</p>
+
+    <div class="faq-wrapper">
+      
+      <!-- FAQ 1 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          Kya products 100% original hain? 
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Ji bilkul. Hearty par sabhi supplements directly authorized distributors se aate hain. Har product ke saath original barcode aur expiry date hoti hai.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          Delivery kitne din me ho jati hai?
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Peshawar me 1-2 din aur baqi Pakistan me 3-4 working days me delivery ho jati hai. COD aur Online payment dono available hain.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          Kya Dr. Mahnoor se consultation mil sakti hai?
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Ji haan! Har order ke saath free 10 min consultation milti hai. Zyada detail ke liye aap "Our Team" section se appointment book kar sakte hain.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          Return/Exchange policy kya hai?
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Agar product damage ya galat nikle to 7 din ke andar return ya exchange karwa sakte hain. Sealed products return nahi hote.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ========== FAQ KHATAM ========== -->
+ <!-- ========== BEFORE AFTER SECTION ========== -->
+<section id="results" class="results-section">
+  <div class="container">
+    
+    <h2>Real Results, Real People</h2>
+    <p class="subtitle">Hearty ke saath 1000+ logon ki sehat aur confidence badli</p>
+
+    <div class="results-grid">
+      
+      <!-- Result 1 -->
+      <div class="result-card">
+        <div class="result-images">
+          <div class="img-box">
+            <img src="before 1.jpg" alt="Before">
+            <span>Before</span>
+          </div>
+          <div class="img-box">
+            <img src="after.jpg" alt="After">
+            <span>After</span>
+          </div>
+        </div>
+        <div class="result-info">
+          <h4>Skin Glow in 30 Days</h4>
+          <p>"Collagen + Vitamin C se meri skin itni clear ho gayi. Pimples bhi khatam!"</p>
+          <span class="name">- Ayesha K.</span>
+        </div>
+      </div>
+
+      <!-- Result 2 -->
+      <div class="result-card">
+        <div class="result-images">
+          <div class="img-box">
+            <img src="hairs 1.jpg" alt="Before">
+            <span>Before</span>
+          </div>
+          <div class="img-box">
+            <img src="hairs2.jpg" alt="After">
+            <span>After</span>
+          </div>
+        </div>
+        <div class="result-info">
+          <h4>Hairs Fall Control & Growth</h4>
+          <p>"Biotin+Hair Serum se 6 hafty me hair fall 90% kam ho giya. Hairs phly se ziyadaw strong aur shiny han"</p>
+          <span class="name">- Ahmed R.</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ========== BEFORE AFTER KHATAM ========== -->
+
+<!-- ========== SECTION 5: CATEGORIES GRID ========== -->
+<section class="categories-grid-section">
+    <div class="category-card">
+        <div class="category-card-text">
+            <h3>Essential<br>Oils</h3>
+            <button class="btn-orange">Explore Category</button>
+        </div>
+        <div class="category-card-img">
+            <img src="ESSENTIAL OIL.jpg" alt="Essential Oils">
+        </div>
+    </div>
+    <div class="category-card">
+        <div class="category-card-text">
+            <h3>Powders</h3>
+            <button class="btn-orange">Explore Category</button>
+        </div>
+        <div class="category-card-img">
+            <img src="POWDERS.jpg" alt="Marine Collagen Powder">
+        </div>
+    </div>
+</section>
+
+<!-- ========== SECTION 6: LATEST PRODUCTS ========== -->
+<section id="shop" class="latest-products">
+    <div class="latest-header">
+        <h2>Latest Products</h2>
+        <button class="btn-orange">Show more</button>
+    </div>
+    <div class="latest-grid">
+        <div>
+            <div class="latest-product-img"><img src="VITAL PROTEIN.jpg" alt="Collagen Peptides"></div>
+            <h3 class="product-name">Collagen Peptides</h3>
+            <p class="product-price">15,000PKR</p>
+            <a href="#" class="add-to-cart">Add to Cart →</a>
+        </div>
+        <div>
+            <div class="latest-product-img"><img src="PEPPERMINT SOFT JEL.jpg" alt="Peppermint Softgels"></div>
+            <h3 class="product-name">Peppermint Softgels</h3>
+            <p class="product-price">4,650PKR</p>
+            <a href="#" class="add-to-cart">Add to Cart →</a>
+        </div>
+        <div>
+            <div class="latest-product-img"><img src="SPEARMINT OIL.jpg" alt="Spearmint Oil"></div>
+            <h3 class="product-name">Spearmint Oil</h3>
+            <p class="product-price">5,800PKR</p>
+            <a href="#" class="add-to-cart">Add to Cart →</a>
+        </div>
+        <div>
+            <div class="latest-product-img"><img src="RICE PIC.jpg" alt="Rice Protein"></div>
+            <h3 class="product-name">Rice Protein</h3>
+            <p class="product-price">31,920PKR</p>
+            <a href="#" class="add-to-cart">Add to Cart →</a>
+        </div>
+    </div>
+</section>
+<!-- ========== CUTE FREEBIE CORNER SECTION ========== -->
+<section id="freebies" class="freebie-section">
+  <div class="container">
+    <div class="freebie-header">
+      <span class="cute-badge">🎁 Free For You!</span>
+      <h2>Grab Your Free Wellness Goodies</h2>
+      <p>Because we love you! Download these cute guides and start your journey today ✨</p>
+    </div>
+
+    <div class="freebie-grid">
+      
+      <div class="freebie-card">
+        <div class="freebie-icon">📖</div>
+        <h3>7-Day Meal Plan</h3>
+        <p>Easy, tasty & healthy recipes for fat loss. PDF + Grocery List included!</p>
+        <a href="#" class="download-btn">Download Free 💌</a>
+      </div>
+
+      <div class="freebie-card">
+        <div class="freebie-icon">🏋️‍♀️</div>
+        <h3>Home Workout Guide</h3>
+        <p>No gym needed! 15-min daily workouts with cute illustrations.</p>
+        <a href="#" class="download-btn">Download Free 💪</a>
+      </div>
+
+      <div class="freebie-card">
+        <div class="freebie-icon">📝</div>
+        <h3>Water + Habit Tracker</h3>
+        <p>Cute printable tracker to stay consistent with your health goals.</p>
+        <a href="#" class="download-btn">Download Free 🌸</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ========== FREEBIE CORNER END ========== -->
+<!-- ========== CUTE HEALTH TIPS SECTION ========== -->
+<section id="tips" class="tips-section">
+  <div class="container">
+    <div class="tips-header">
+      <span class="cute-badge">💡 Daily Dose of Wellness</span>
+      <h2>Little Tips, Big Results!</h2>
+      <p>Save these and make them a part of your routine 🌸</p>
+    </div>
+
+    <div class="tips-grid">
+      
+      <div class="tip-card pink">
+        <div class="tip-emoji">💧</div>
+        <h3>Hydrate First</h3>
+        <p>Start your day with 2 glasses of warm water. It boosts metabolism by 30%!</p>
+      </div>
+
+      <div class="tip-card peach">
+        <div class="tip-emoji">🥗</div>
+        <h3>Protein Power</h3>
+        <p>Add protein to every meal. It keeps you full and builds lean muscle.</p>
+      </div>
+
+      <div class="tip-card lavender">
+        <div class="tip-emoji">😴</div>
+        <h3>Sleep 8 Hours</h3>
+        <p>Good sleep = faster fat loss + better mood. Your body heals at night!</p>
+      </div>
+
+      <div class="tip-card mint">
+        <div class="tip-emoji">🚶‍♀️</div>
+        <h3>10k Steps</h3>
+        <p>Walk 10,000 steps daily. It's the easiest way to stay active and healthy.</p>
+      </div>
+
+      <div class="tip-card yellow">
+        <div class="tip-emoji">🍎</div>
+        <h3>Eat The Rainbow</h3>
+        <p>Different color fruits & veggies = different nutrients. Mix it up!</p>
+      </div>
+
+      <div class="tip-card blue">
+        <div class="tip-emoji">🧘‍♀️</div>
+        <h3>5 Min Mindfulness</h3>
+        <p>Take 5 minutes to breathe. Less stress = better health results.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ========== HEALTH TIPS END ========== -->
+
+<!-- ========== SECTION 7: OUR ADVANTAGES ========== -->
+<section class="advantages-section">
+    <h2>Our Advantages</h2>
+    <p>We use our knowledge and expertise to help you live your best life. This means creating natural health & wellness products that help people make their life better</p>
+    <div class="advantages-grid">
+        <div class="advantage-card"><h3>Healthy nails & hair</h3><p>We create balance daily in people's lives with our products</p></div>
+        <div class="advantage-card"><h3>Pain relieve</h3><p>We create balance daily in people's lives with our products</p></div>
+        <div class="advantage-card"><h3>Better sleep</h3><p>We create balance daily in people's lives with our products</p></div>
+        <div class="advantage-card"><h3>Detox & Cleanse</h3><p>We create balance daily in people's lives with our products</p></div>
+        <div class="advantage-card"><h3>Muscles support</h3><p>We create balance daily in people's lives with our products</p></div>
+        <div class="advantage-card"><h3>Immune support</h3><p>We create balance daily in people's lives with our products</p></div>
+    </div>
+</section>
+<!-- ========== CUTE COMMUNITY BANNER SECTION ========== -->
+<section id="community" class="community-section">
+  <div class="container">
+    <div class="community-wrapper">
+      
+      <div class="community-text">
+        <div class="cute-icons">👭 ✨ 🥗</div>
+        <h2>Join 10,000+ Girls On Their Wellness Journey</h2>
+        <p>You're not alone! Be a part of our supportive Hearty Family. Share wins, ask questions, and get daily motivation 💕</p>
+        
+        <div class="community-stats">
+          <div>
+            <h4>10K+</h4>
+            <span>Members</span>
+          </div>
+          <div>
+            <h4>500+</h4>
+            <span>Success Stories</span>
+          </div>
+          <div>
+            <h4>24/7</h4>
+            <span>Support</span>
+          </div>
+        </div>
+
+        <a href="https://wa.me/923001234567" target="_blank" class="join-btn">Join Our WhatsApp Group 💌</a>
+      </div>
+
+      <div class="community-image">
+        <img src="commu.jpg" alt="Community">
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ========== COMMUNITY BANNER END ========== -->
+
+<!-- ========== CONTACT SECTION ========== -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    
+    <h2>Get Your Free Consultation</h2>
+    <p class="subtitle">Talk to Dr. Mahnoor and get your personalized health plan</p>
+
+    <div class="contact-wrapper">
+      
+      <!-- LEFT: Brand Info Card -->
+      <div class="contact-info">
+        <h3>Hearty Health Clinic</h3>
+        <p><strong>📍 Address:</strong> Hayatabad Medical Complex, Peshawar, KPK</p>
+        <p><strong>📞 Phone:</strong> +92 300 1234567</p>
+        <p><strong>📧 Email:</strong> info@hearty.com</p>
+        <p><strong>⏰ Timings:</strong> Mon - Sat: 10:00 AM - 8:00 PM</p>
+
+        <div class="socials">
+          <a href="#">📘 Facebook</a>
+          <a href="#">📷 Instagram</a>
+          <a href="#">💬 WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Form Card -->
+      <div class="contact-form">
+        <form>
+          <input type="text" placeholder="Your Full Name" required>
+          <input type="tel" placeholder="WhatsApp Number" required>
+          <select required>
+            <option value="">Select Your Concern</option>
+            <option>Hair Fall & Hair Growth</option>
+            <option>Skin Glow & Acne Treatment</option>
+            <option>Weight Management</option>
+            <option>Energy & Immunity Boost</option>
+            <option>General Health Checkup</option>
+          </select>
+          <textarea placeholder="Describe your health concern..." rows="4"></textarea>
+          <button type="submit">Book Free Consultation</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ========== CONTACT END ========== -->
+<!-- ========== CONTACT KHATAM ========== -->
+<!-- ========== DOCTOR'S MESSAGE SECTION ========== -->
+<section id="doctor-message" class="doctor-message-section">
+  <div class="container">
+    
+    <div class="doctor-wrapper">
+      
+      <!-- Left: Doctor Image + Video Play -->
+      <div class="doctor-media">
+        <img src="pic1.jpg" alt="Dr. Mahnoor">
+        <a href="#" class="play-btn">▶ Watch Message</a>
+      </div>
+
+      <!-- Right: Message Content -->
+      <div class="doctor-text">
+        <span class="tag">A MESSAGE FROM THE FOUNDER</span>
+        <h2>Hi, I'm Dr. Mahnoor</h2>
+        <p class="intro">Certified Nutritionist & Founder of Hearty Health</p>
+        
+        <p>"I started Hearty because I was tired of seeing people waste money on fake supplements. Every product here is personally tested by me and my team. Your health is not a trend - it's a lifestyle.</p>
+        
+        <p>My promise to you: 100% authentic products, real results, and support at every step of your journey."</p>
+
+        <div class="signature">
+          <img src="stamp.jpg" alt="Signature">
+          <p><strong>Dr. Mahnoor</strong><br>Founder & Head Nutritionist</p>
+        </div>
+
+        <a href="#contact" class="book-btn">Book 1-on-1 Call With Me</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ========== CUTE NEWSLETTER SECTION ========== -->
+<section id="newsletter" class="newsletter-section">
+  <div class="container">
+    <div class="newsletter-wrapper">
+      
+      <div class="newsletter-image">
+        <img src="wellness.jpg" alt="Wellness Box">
+      </div>
+
+      <div class="newsletter-content">
+        <div class="cute-icons">✨ 💊 🌿 🥰</div>
+        <h2>Join The Hearty Family!</h2>
+        <p>Get weekly health tips, exclusive discounts, and cute freebies delivered to your inbox 💌</p>
+        
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email address..." required>
+          <button type="submit">Subscribe Me 💕</button>
+        </form>
+        
+        <p class="small-note">No spam, we promise! Unsubscribe anytime 🌸</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ========== NEWSLETTER END ========== -->
+<!-- ========== DOCTOR MESSAGE END ========== -->
+<!-- ========== SECTION 8: FOOTER ========== -->
+ <section id="contact" class="contact-section"> 
+<footer class="footer">
+    <div class="footer-top">
+        <div class="footer-col-1">
+            <div class="logo"><span>❤️</span> Hearty</div>
+            <p>Everything you need for<br>better health.</p>
+        </div>
+        <div class="footer-col-2">
+            <div class="footer-contact"><span>📍</span><span>1234 HEARTYZONE NEAR POF COLONY<br>SULTANPUR HAVELIAN CANTT</span></div>
+           <section id="contact" class="contact-section"> <div  class="footer-contact"><span>📞</span><span>03156798450</span></div>
+        </div>
+        <div class="footer-col">
+            <h4>Shop</h4>
+            <ul><li><a href="#shop">Shop All</a></li><li><a href="#">Supplements</a></li><li><a href="#">Essential Oils</a></li><li><a href="#">Powders</a></li></ul>
+        </div>
+        <div class="footer-col">
+            <h4>About</h4>
+            <ul><li><a href="#">About Us</a></li><li><a href="#">Our Team</a></li><li><a href="#">Blog</a></li><li><a href="#">Testimonials</a></li></ul>
+        </div>
+        <div class="footer-col">
+            <h4>Customer Care</h4>
+            <ul><li><a href="#">Contact us</a></li><li><a href="#">FAQs</a></li><li><a href="#">Returns & Exchanges</a></li><li><a href="#">Support</a></li></ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© mahnoor <a href="#">Licensing</a></p>
+        <p>nothing<a href="#">nothing</a>. Powered by nothing</p>
+    </div>
+</footer></section>
+ <a href="#" id="backToTop" class="floating-back-btn">⬆</a>
+<script>
+  const faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(item => {
+    const question = item.querySelector('.faq-question');
+    question.addEventListener('click', () => {
+      item.classList.toggle('active');
+    })
+  });
+</script>
+<script>
+// ========== 1. SMOOTH SCROLL FOR ALL LINKS ==========
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if(target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
+// ========== 2. COUNTDOWN TIMER FOR OFFER SECTION ==========
+function startCountdown() {
+  // Set the date to this Sunday 11:59 PM
+  let countDownDate = new Date();
+  countDownDate.setDate(countDownDate.getDate() + (7 - countDownDate.getDay()));
+  countDownDate.setHours(23, 59, 59, 999);
+
+  let timer = setInterval(function() {
+    let now = new Date().getTime();
+    let distance = countDownDate - now;
+
+    let days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    let hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    let minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    let seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    // Update the countdown boxes
+    let timeBoxes = document.querySelectorAll('.time-box h4');
+    if(timeBoxes.length >= 4) {
+      timeBoxes[0].innerHTML = days.toString().padStart(2, '0');
+      timeBoxes[1].innerHTML = hours.toString().padStart(2, '0');
+      timeBoxes[2].innerHTML = minutes.toString().padStart(2, '0');
+      timeBoxes[3].innerHTML = seconds.toString().padStart(2, '0');
+    }
+
+    if (distance < 0) {
+      clearInterval(timer);
+      document.querySelector('.countdown').innerHTML = "OFFER EXPIRED!";
+    }
+  }, 1000);
+}
+startCountdown();
+
+// ========== 3. NEWSLETTER FORM SUBMIT ==========
+let newsletterForm = document.querySelector('.newsletter-form');
+if(newsletterForm) {
+  newsletterForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    let email = this.querySelector('input[type="email"]').value;
+
+    // Yahan apna email API ya Google Sheet link lagana
+    alert('Thank you! 💕 We will send cute health tips to: ' + email);
+    this.reset();
+  });
+}
+
+// ========== 4. CONTACT FORM SUBMIT ==========
+let contactForm = document.querySelector('.contact-form');
+if(contactForm) {
+  contactForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Message sent! 💌 We will get back to you within 24 hours.');
+    this.reset();
+  });
+}
+
+// ========== 5. SCROLL ANIMATION - FADE IN ==========
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) {
+      entry.target.style.opacity = 1;
+      entry.target.style.transform = 'translateY(0)';
+    }
+  });
+});
+
+document.querySelectorAll('.stat-box,.tip-card,.love-card,.freebie-card').forEach(el => {
+  el.style.opacity = 0;
+  el.style.transform = 'translateY(30px)';
+  el.style.transition = '0.6s ease';
+  observer.observe(el);
+});
+
+// ========== 6. ACTIVE NAV LINK ON SCROLL ==========
+window.addEventListener('scroll', () => {
+  let sections = document.querySelectorAll('section[id]');
+  let scrollY = window.pageYOffset;
+
+  sections.forEach(current => {
+    let sectionHeight = current.offsetHeight;
+    let sectionTop = current.offsetTop - 100;
+    let sectionId = current.getAttribute('id');
+
+    if(scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+      document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+      document.querySelector('nav a[href*=' + sectionId + ']')?.classList.add('active');
+    }
+  });
+});
+
+console.log('Hearty Website Loaded Successfully 💕');
+</script>
+<script>
+// Show button when scroll down 300px
+let backBtn = document.getElementById('backToTop');
+
+window.addEventListener('scroll', () => {
+  if(window.scrollY > 300) {
+    backBtn.classList.add('show');
+  } else {
+    backBtn.classList.remove('show');
+  }
+});
+</script>
+</body>
+</html>
